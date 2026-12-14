@@ -1,0 +1,37 @@
+# Repo memakai pola "whitelist": semua diabaikan, lalu hanya yang dibutuhkan dibuka.
+# Tujuan: teman bisa clone, menjalankan aplikasi, dan mengulang analisis tanpa file besar.
+
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/model.joblib
+!/aplikasi/
+!/analisis/
+!/docs/
+!/KIcauv3/
+
+# --- kode tim: hanya pipeline + skrip unduh dataset (dataset 2,6 GB tidak di-push) ---
+/KIcauv3/*
+!/KIcauv3/01_download_data.py
+!/KIcauv3/requirements.txt
+!/KIcauv3/klasifikasi_suara_burung/
+# data/raw, processed, features, experiments sudah diabaikan oleh .gitignore tim di dalam folder itu
+
+# --- analisis: skrip + ringkasan hasil; audio unduhan dan fitur besar bisa dibuat ulang ---
+/analisis/data_ood/
+/analisis/data_validasi/
+/analisis/uji_blackbox/
+/analisis/hasil/fitur_segmen.npz
+/analisis/*.log
+
+# --- dokumen ---
+/docs/revisi/_unpack/
+~$*
+
+# --- umum ---
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store

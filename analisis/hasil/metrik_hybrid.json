@@ -1,0 +1,154 @@
+{
+  "rekaman_uji_total": 400,
+  "rekaman_uji_tanpa_segmen": 21,
+  "rekaman_uji_tanpa_segmen_per_spesies": {
+    "kepodang": 5,
+    "cinenen_pisang": 3,
+    "trucukan": 3,
+    "kenari": 2,
+    "perkutut": 2,
+    "pleci": 2,
+    "hwamei": 1,
+    "kacer": 1,
+    "murai_batu": 1,
+    "sriganti": 1
+  },
+  "segmen_uji": 2354,
+  "detik_prediksi_per_1000_segmen": 17.848,
+  "segmen": {
+    "n": 2354,
+    "accuracy": 0.6898895497026338,
+    "balanced_accuracy": 0.6672838717591296,
+    "macro_precision": 0.6727442876768327,
+    "macro_recall": 0.6672838717591296,
+    "macro_f1": 0.6683877477301283,
+    "weighted_f1": 0.6892081569792142,
+    "roc_auc_ovr": 0.942243517193857,
+    "top3_accuracy": 0.872982158028887
+  },
+  "rekaman": {
+    "n": 379,
+    "accuracy": 0.7440633245382586,
+    "balanced_accuracy": 0.7417186938239568,
+    "macro_precision": 0.7488315061444153,
+    "macro_recall": 0.7417186938239568,
+    "macro_f1": 0.7402025128682241,
+    "weighted_f1": 0.7417344703285175,
+    "roc_auc_ovr": 0.9605047375870652,
+    "top3_accuracy": 0.9050131926121372
+  },
+  "rekaman_tanpa_duplikat": {
+    "n": 377,
+    "accuracy": 0.7480106100795756,
+    "balanced_accuracy": 0.7461046587362377,
+    "macro_precision": 0.7521527585278177,
+    "macro_recall": 0.7461046587362377,
+    "macro_f1": 0.7443021550592643,
+    "weighted_f1": 0.745339805539055,
+    "roc_auc_ovr": 0.9620082581574595,
+    "top3_accuracy": 0.9071618037135278
+  },
+  "duplikat_di_uji": {
+    "perkutut_155": "murai_batu",
+    "perkutut_156": "pleci"
+  },
+  "komponen_knn_rekaman": {
+    "n": 379,
+    "accuracy": 0.6015831134564644,
+    "balanced_accuracy": 0.5977486335381071,
+    "macro_precision": 0.627691156430287,
+    "macro_recall": 0.5977486335381071,
+    "macro_f1": 0.5891744213829794,
+    "weighted_f1": 0.591577478187103,
+    "roc_auc_ovr": 0.9199009270713614,
+    "top3_accuracy": 0.8258575197889182
+  },
+  "knn_oof_acc_train": 0.5016586105582409,
+  "knn_acc_test_segmen": 0.5934579439252337,
+  "xgb_best_iteration": 366,
+  "kesalahan_terbanyak_rekaman": [
+    [
+      "Kepodang",
+      "Murai Batu",
+      6
+    ],
+    [
+      "Trucukan",
+      "Murai Batu",
+      5
+    ],
+    [
+      "Kepodang",
+      "Hwamei",
+      4
+    ],
+    [
+      "Pleci",
+      "Sriganti",
+      4
+    ],
+    [
+      "Trucukan",
+      "Cinenen Pisang",
+      4
+    ],
+    [
+      "Trucukan",
+      "Kepodang",
+      4
+    ],
+    [
+      "Kacer",
+      "Hwamei",
+      3
+    ],
+    [
+      "Kacer",
+      "Kepodang",
+      3
+    ]
+  ],
+  "kesalahan_terbanyak_segmen": [
+    [
+      "Kepodang",
+      "Murai Batu",
+      29
+    ],
+    [
+      "Kacer",
+      "Kenari",
+      27
+    ],
+    [
+      "Pleci",
+      "Sriganti",
+      27
+    ],
+    [
+      "Sriganti",
+      "Kenari",
+      26
+    ],
+    [
+      "Trucukan",
+      "Murai Batu",
+      22
+    ],
+    [
+      "Murai Batu",
+      "Trucukan",
+      21
+    ],
+    [
+      "Hwamei",
+      "Kacer",
+      20
+    ],
+    [
+      "Kenari",
+      "Kacer",
+      19
+    ]
+  ],
+  "xgb_n_pohon_per_kelas": 366
+}

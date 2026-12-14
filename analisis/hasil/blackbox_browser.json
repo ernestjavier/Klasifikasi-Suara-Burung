@@ -1,0 +1,34 @@
+{
+  "ponsel": {
+    "hasil": "Diuji dengan emulasi layar ponsel 390 × 844 px (Microsoft Edge): kedua halaman tampil satu kolom tanpa gulir horizontal, tombol dan kartu hasil memenuhi lebar layar",
+    "status": "Berhasil (emulasi)"
+  },
+  "screenshot": {
+    "desktop_kenari": "Kenari 91%",
+    "ponsel": {
+      "lebar_viewport": 390,
+      "lebar_dokumen_unggah": 390,
+      "lebar_dokumen_hasil": 390,
+      "status_ood": "Tidak dikenali — keyakinan di bawah ambang 65%; kandidat terdekat:",
+      "top_ood": "Kacer 24%"
+    }
+  },
+  "mikrofon": {
+    "hasil": "Perekaman 16 detik lewat MediaRecorder menghasilkan rekaman_mikrofon.webm, terkirim ke /api/predict, dan hasil tampil (Kenari 94%, 4 segmen). Masukan mikrofon memakai mikrofon tiruan Edge yang memutar 15 detik rekaman uji Kenari",
+    "status": "Berhasil (mikrofon tiruan)"
+  },
+  "mic_belum": true,
+  "mikrofon_raw": {
+    "ok": true,
+    "berkas": "rekaman_mikrofon.webm",
+    "durasi_rekam_s": 15.6,
+    "top1": [
+      "Kenari",
+      "94%"
+    ],
+    "status": "Prediksi teratas",
+    "segmen": "4",
+    "durasi": "15,12 detik",
+    "http": 200
+  }
+}

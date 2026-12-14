@@ -1,0 +1,44 @@
+{
+  "baris": [
+    {
+      "hasil": "Tiga spesies tampil (Kenari 91%, Kacer 5%, Sriganti 1%) beserta spektrogram; 18 segmen, waktu proses 7,7 dtk",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "Keduanya diproses. MP3 (rekaman uji Murai Batu): Perkutut 22%, versi WAV: Kepodang 25%. M4A (rekaman uji Trucukan): Trucukan 58%, versi WAV: Trucukan 57%",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "HTTP 415, pesan “Format tidak didukung. Gunakan WAV, MP3, FLAC, OGG, atau M4A.” untuk .txt dan .jpg, tanpa prediksi",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "File 21,9 MB ditolak: HTTP 413, pesan “Ukuran file melebihi 20 MB.”",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "HTTP 422, pesan “Tidak ada kicauan yang terdeteksi setelah bagian hening dibuang.”",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "Perekaman 16 detik lewat MediaRecorder menghasilkan rekaman_mikrofon.webm, terkirim ke /api/predict, dan hasil tampil (Kenari 94%, 4 segmen). Masukan mikrofon memakai mikrofon tiruan Edge yang memutar 15 detik rekaman uji Kenari",
+      "status": "Berhasil (mikrofon tiruan)"
+    },
+    {
+      "hasil": "15 dari 20 rekaman OOD berstatus “tidak dikenali” (ambang 0,65); 5 lainnya tetap dikenali sebagai salah satu dari 10 spesies",
+      "status": "Berhasil sebagian"
+    },
+    {
+      "hasil": "10 spesies tampil sebagai chip di halaman unggah, data dari GET /api/species",
+      "status": "Berhasil"
+    },
+    {
+      "hasil": "Diuji dengan emulasi layar ponsel 390 × 844 px (Microsoft Edge): kedua halaman tampil satu kolom tanpa gulir horizontal, tombol dan kartu hasil memenuhi lebar layar",
+      "status": "Berhasil (emulasi)"
+    }
+  ],
+  "mic_belum": true,
+  "temuan": "(1) prediksi aplikasi identik dengan prediksi skrip evaluasi pada 379 rekaman uji, sehingga pemakaian modul preprocessing yang sama terbukti mencegah perbedaan fitur antara pelatihan dan aplikasi; (2) akurasi pada 20 rekaman baru (35% peringkat pertama, 80% tiga teratas) jauh di bawah akurasi data uji (74,4%), sehingga model belum cukup tangguh untuk rekaman di luar dataset, meskipun jumlah rekaman validasi masih kecil; (3) konversi ke MP3 mengubah peringkat pertama rekaman uji Murai Batu yang keyakinannya rendah (Kepodang 25% pada WAV, Perkutut 22% pada MP3), sedangkan rekaman berkeyakinan tinggi tidak berubah; (4) ambang 0,65 menolak 75% rekaman OOD, tetapi 49% rekaman uji juga berstatus “tidak dikenali”, sehingga aplikasi tetap menampilkan tiga kandidat pada status tersebut; (5) waktu proses bertambah seiring durasi rekaman: rata-rata 2,63 detik untuk rekaman uji (rata-rata durasi 24,3 detik) dan 7,7 detik untuk rekaman Kenari 60 detik.",
+  "rencana": "Menguji aplikasi dengan mikrofon ponsel asli di lapangan dan menambah rekaman validasi baru per spesies, karena akurasi pada rekaman baru masih jauh di bawah akurasi data uji.",
+  "status_minggu15": "Selesai"
+}

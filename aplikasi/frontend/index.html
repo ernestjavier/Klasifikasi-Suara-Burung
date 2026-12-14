@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pengenal Suara Burung</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Pengenal Suara Burung</h1>
+  <span>MFCC + Hybrid KNN–XGBoost</span>
+</header>
+
+<!-- Halaman unggah dan rekam -->
+<main id="hal-unggah">
+  <h2>Unggah atau rekam suara burung</h2>
+  <p class="s">Aplikasi menebak spesies burung dari rekaman kicauan dan menampilkan tiga kemungkinan teratas.</p>
+
+  <label class="drop" id="drop">
+    <input type="file" id="file" accept=".wav,.mp3,.flac,.ogg,.m4a,audio/*" hidden>
+    <div class="ic">&#9835;</div>
+    <b id="drop-judul">Seret file audio ke sini</b>
+    <span id="drop-sub">atau klik untuk memilih file</span><br>
+    <small>WAV, MP3, FLAC, OGG, M4A &bull; maks. 20 MB &bull; minimal 2 detik kicauan</small>
+  </label>
+
+  <div class="or">atau</div>
+  <button class="btn rec" id="btn-rekam" type="button">&#9679; Rekam dari mikrofon</button>
+  <button class="btn go" id="btn-analisis" type="button" disabled>Analisis Suara</button>
+  <div class="err" id="err" hidden></div>
+
+  <div class="judul-chips">Spesies yang dikenali (<span id="n-spesies">10</span>):</div>
+  <div class="chips" id="chips"></div>
+  <div class="note">Rekam sedekat mungkin dengan burung dan hindari suara orang atau musik. Rekaman burung di luar 10 spesies akan ditampilkan sebagai <b>tidak dikenali</b>.</div>
+</main>
+
+<!-- Halaman hasil -->
+<main id="hal-hasil" hidden>
+  <audio id="player" controls></audio>
+  <img class="spec" id="spec" alt="Spektrogram rekaman">
+  <div class="cap">Spektrogram rekaman setelah band-pass dan reduksi noise</div>
+
+  <div class="top" id="top">
+    <div class="r" id="top-status">Prediksi teratas</div>
+    <div class="top-baris">
+      <div>
+        <div class="n" id="top-nama"></div>
+        <div class="l" id="top-ilmiah"></div>
+      </div>
+      <div class="pct" id="top-pct"></div>
+    </div>
+    <div class="big"><i id="top-bar"></i></div>
+  </div>
+  <div id="alternatif"></div>
+
+  <div class="meta">
+    <div><b id="m-durasi"></b>durasi</div>
+    <div><b id="m-segmen"></b>segmen 4 detik</div>
+    <div><b id="m-model"></b>model</div>
+    <div><b id="m-waktu"></b>waktu proses</div>
+  </div>
+  <div class="desc" id="desc"></div>
+  <button class="btn again" id="btn-lagi" type="button">Analisis rekaman lain</button>
+</main>
+
+<div class="loading" id="loading" hidden><div class="spin"></div><p>Menganalisis rekaman&hellip;</p></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

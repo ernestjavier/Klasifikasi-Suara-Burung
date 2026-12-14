@@ -1,0 +1,19 @@
+# Config untuk dataset xeno-canto (dataset_xc/, hasil 01_download_xenocanto.py).
+# Mewarisi config_kicau.yaml; path data & hasil dipisah dari dataset GBIF.
+#
+# Jalankan dari folder klasifikasi_suara_burung/:
+#   python run_pipeline.py --config config/config_kicau_xc.yaml --stage all
+base: config_kicau.yaml
+
+paths:
+  raw_dir: ../dataset_xc
+  manifest: data_xc/manifest.csv
+  split: data_xc/split.csv
+  processed_dir: data_xc/processed
+  features_dir: data_xc/features
+  experiments_dir: experiments_xc
+
+manifest:
+  # kolom: recordist, country, type, quality, license, url, ... (untuk atribusi
+  # dan bisa dipakai split.group_by: recordist)
+  metadata_csv: ../dataset_xc/metadata.csv

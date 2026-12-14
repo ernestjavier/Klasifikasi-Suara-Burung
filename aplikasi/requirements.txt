@@ -1,0 +1,12 @@
+fastapi==0.168.0
+uvicorn==0.57.0
+python-multipart
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+librosa==1.0.1
+soundfile==0.14.0
+noisereduce==3.0.3
+joblib==1.6.0
+matplotlib==3.11.2

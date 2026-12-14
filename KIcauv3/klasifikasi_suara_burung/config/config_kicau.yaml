@@ -1,0 +1,32 @@
+# Config proyek KIcauv3: 10 spesies (kenari, murai_batu + 8 spesies tambahan).
+# Mewarisi config.yaml; hanya nilai di bawah yang ditimpa.
+#
+# Jalankan dari folder klasifikasi_suara_burung/:
+#   python run_pipeline.py --config config/config_kicau.yaml --stage all
+base: config.yaml
+
+n_jobs: 2                           # mesin 2 core
+
+device:
+  type: cpu
+
+paths:
+  raw_dir: ../dataset               # dataset/<spesies>/*.wav milik proyek KIcauv3
+  manifest: data/manifest.csv
+  split: data/split.csv
+  processed_dir: data/processed
+  features_dir: data/features
+  experiments_dir: experiments
+
+preprocess:
+  sample_rate: 16000                # audio hasil 01_download_data.py sudah 16 kHz
+  bandpass:
+    low_hz: 500
+    high_hz: 7500                   # di bawah Nyquist 8 kHz
+
+# Tuning Optuna & ablation sangat lama di CPU 2 core; nyalakan bila perlu:
+#   python run_pipeline.py --config config/config_kicau.yaml --stage tune --set tuning.enabled=true
+tuning:
+  enabled: false
+ablation:
+  enabled: false

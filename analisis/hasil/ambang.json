@@ -1,0 +1,23 @@
+{
+  "ambang": 0.65,
+  "n_uji": 379,
+  "n_ood": 20,
+  "n_ood_tanpa_segmen": 0,
+  "uji_diterima": 0.5145118733509235,
+  "ood_ditolak": 0.75,
+  "akurasi_yang_diterima": 0.9282051282051282,
+  "median_skor_uji": 0.6612,
+  "median_skor_ood": 0.4889,
+  "median_skor_uji_benar": 0.7713,
+  "median_skor_uji_salah": 0.4432,
+  "ood_top1": {
+    "cinenen_pisang": 10,
+    "kacer": 3,
+    "pleci": 2,
+    "murai_batu": 1,
+    "hwamei": 1,
+    "kepodang": 1,
+    "perkutut": 1,
+    "kenari": 1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "uji": {
+    "n": 379,
+    "sama": 379,
+    "kesesuaian": 1.0,
+    "selisih_skor_maks": 4.960821100641333e-05,
+    "hanya_skrip": [],
+    "hanya_app": [],
+    "n_422": 21,
+    "accuracy": 0.7440633245382586,
+    "balanced_accuracy": 0.7417186938239568,
+    "macro_f1": 0.7402025128682241,
+    "roc_auc_ovr": 0.9605047375870652,
+    "waktu_rata": 2.6332717678100264,
+    "waktu_median": 1.74,
+    "waktu_klien_rata": 4.710052770448548,
+    "durasi_rata": 24.26134564643799,
+    "catatan_konsistensi": "dengan selisih skor maksimum 0,00005 pada rekaman yang sama, yang berasal dari pembulatan skor pada respons JSON. Sebanyak 21 rekaman uji ditolak aplikasi karena tidak ada kicauan, sama dengan rekaman tanpa segmen pada skrip."
+  },
+  "validasi": {
+    "n": 20,
+    "per_spesies": 2,
+    "top1": 7,
+    "top3": 16,
+    "ditolak": 1,
+    "tidak_dikenali": 10,
+    "catatan": "Sebanyak 1 rekaman ditolak karena tidak ada kicauan setelah bagian hening dibuang dan dihitung sebagai salah. Kesalahan peringkat pertama: Cinenen Pisang → Kenari; Hwamei → Trucukan; Hwamei → Kacer; Kacer → Hwamei; Kepodang → Murai Batu; Kepodang → Sriganti; Murai Batu → Hwamei; Pleci → Kenari; Pleci → Perkutut; Sriganti → Kenari; Sriganti → Murai Batu; Trucukan → Murai Batu.",
+    "banding": "lebih rendah dari",
+    "waktu_rata": 7.700526315789472
+  },
+  "ood": {
+    "n": 20,
+    "n_spesies": 6,
+    "daftar": "Bondol Peking (Lonchura punctulata), Burung Gereja Erasia (Passer montanus), Burung Gereja Rumah (Passer domesticus), Cabai Jawa (Dicaeum trochileum), Cucak Kutilang (Pycnonotus aurigaster), Tekukur (Streptopelia chinensis)",
+    "ditolak_422": 0
+  }
+}

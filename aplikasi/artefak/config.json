@@ -1,0 +1,15 @@
+{
+  "model_path": "../../model.joblib",
+  "kode_tim": "../../KIcauv3/klasifikasi_suara_burung",
+  "sample_rate": 22050,
+  "panjang_segmen_s": 4.0,
+  "overlap_segmen": 0.5,
+  "top_db_hening": 30,
+  "rasio_energi_segmen_min": 0.1,
+  "ambang_hening_dbfs": -50.0,
+  "ambang_keyakinan": 0.65,
+  "ukuran_maks_mb": 20,
+  "format_didukung": [".wav", ".mp3", ".flac", ".ogg", ".m4a", ".webm"],
+  "catatan": "Nilai preprocessing dan fitur dibaca dari config yang tersimpan di model.joblib; nilai di sini hanya untuk validasi dan ambang aplikasi. ambang_keyakinan ditetapkan dari pengujian OOD."
+}
+

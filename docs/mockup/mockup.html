@@ -1,0 +1,57 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DejaVu Sans",Arial,sans-serif;background:#e9edf1;padding:18px;display:flex;gap:22px;width:1530px}
+.lbl{font:600 15px "DejaVu Serif";text-align:center;margin-top:8px;color:#222}
+.col{flex:1}
+.win{background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.12);overflow:hidden;height:730px}
+.bar{background:#f3f4f6;padding:8px 12px;display:flex;gap:6px;align-items:center;border-bottom:1px solid #ddd}
+.dot{width:11px;height:11px;border-radius:50%;background:#d1d5db}.url{margin-left:10px;background:#fff;border:1px solid #ddd;border-radius:6px;padding:3px 10px;font-size:12px;color:#555;flex:1}
+header{background:#1f5f4a;color:#fff;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:20px}header span{font-size:12px;opacity:.85}
+main{padding:22px 26px}
+h2{font-size:17px;color:#1f2937;margin-bottom:6px}p.s{font-size:13px;color:#555;margin-bottom:16px}
+.drop{border:2px dashed #7aa995;border-radius:12px;background:#f3faf6;padding:34px;text-align:center;color:#2f6f57}
+.drop b{display:block;font-size:16px;margin:8px 0 4px}.drop small{color:#666;font-size:12px}
+.ic{font-size:34px}
+.or{text-align:center;color:#888;font-size:13px;margin:14px 0}
+.btn{display:block;width:100%;padding:13px;border-radius:10px;border:0;font-size:15px;font-weight:600;cursor:pointer}
+.rec{background:#fff;border:2px solid #c0392b;color:#c0392b}.go{background:#1f5f4a;color:#fff;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.chip{background:#eef2f7;border-radius:14px;padding:5px 11px;font-size:12px;color:#334}
+.note{margin-top:18px;font-size:12px;color:#666;background:#fafafa;border-left:3px solid #7aa995;padding:9px 12px}
+.player{display:flex;align-items:center;gap:10px;background:#f6f7f9;border-radius:10px;padding:9px 12px;font-size:12px;color:#444;margin-bottom:12px}
+.pl{width:26px;height:26px;border-radius:50%;background:#1f5f4a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}
+.track{flex:1;height:5px;background:#d9dee5;border-radius:3px;position:relative}.track i{position:absolute;left:0;top:0;height:5px;width:35%;background:#1f5f4a;border-radius:3px}
+.spec{width:100%;height:120px;border-radius:8px;display:block}
+.cap{font-size:11px;color:#777;margin:4px 0 14px}
+.top{border:1px solid #cfe3d8;background:#f3faf6;border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.top .r{font-size:12px;color:#2f6f57;font-weight:600}.top .n{font-size:22px;font-weight:700;color:#14382b;margin-top:2px}.top .l{font-style:italic;color:#555;font-size:13px}
+.big{height:12px;background:#d9e8df;border-radius:6px;margin-top:10px;position:relative}.big i{position:absolute;height:12px;border-radius:6px;background:#1f5f4a;width:72%}
+.pct{float:right;font-size:20px;font-weight:700;color:#1f5f4a;margin-top:-34px}
+.row{display:flex;align-items:center;gap:10px;font-size:13px;margin:9px 2px}.row .nm{width:150px}.row .b{flex:1;height:9px;background:#eceff3;border-radius:5px;position:relative}.row .b i{position:absolute;height:9px;border-radius:5px;background:#8fb8a6}.row .v{width:44px;text-align:right;color:#444}
+.meta{display:flex;gap:8px;margin:14px 0 4px}.meta div{flex:1;background:#f6f7f9;border-radius:8px;padding:8px;text-align:center;font-size:11px;color:#666}.meta b{display:block;font-size:15px;color:#222}
+.desc{font-size:12px;color:#444;background:#fafafa;border-radius:8px;padding:10px 12px;margin-top:10px;line-height:1.5}
+.again{background:#fff;border:2px solid #1f5f4a;color:#1f5f4a;margin-top:14px}
+</style></head><body>
+<div class="col"><div class="win"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">localhost:8000</span></div>
+<header><h1>Pengenal Suara Burung</h1><span>MFCC + Class-Based Late Fusion</span></header>
+<main><h2>Unggah atau rekam suara burung</h2><p class="s">Aplikasi menebak spesies burung dari rekaman kicauan dan menampilkan tiga kemungkinan teratas.</p>
+<div class="drop"><div class="ic">&#9835;</div><b>Seret file audio ke sini</b>atau klik untuk memilih file<br><small>WAV, MP3, FLAC, OGG, M4A &bull; maks. 20 MB &bull; minimal 2 detik kicauan</small></div>
+<div class="or">atau</div><button class="btn rec">&#9679; Rekam dari mikrofon</button>
+<button class="btn go">Analisis Suara</button>
+<div style="margin-top:20px;font-size:13px;color:#333;font-weight:600">Spesies yang dikenali (10):</div>
+<div class="chips"><span class="chip">Cinenen Pisang</span><span class="chip">Hwamei</span><span class="chip">Kacer</span><span class="chip">Kenari</span><span class="chip">Kepodang</span><span class="chip">Murai Batu</span><span class="chip">Perkutut</span><span class="chip">Pleci</span><span class="chip">Sriganti</span><span class="chip">Trucukan</span></div>
+<div class="note">Rekam sedekat mungkin dengan burung dan hindari suara orang atau musik. Rekaman burung di luar 10 spesies akan ditampilkan sebagai <b>tidak dikenali</b>.</div>
+</main></div><div class="lbl">(a) Halaman unggah dan rekam</div></div>
+
+<div class="col"><div class="win"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">localhost:8000/hasil</span></div>
+<header><h1>Pengenal Suara Burung</h1><span>MFCC + Class-Based Late Fusion</span></header>
+<main><div class="player"><span class="pl">&#9654;</span><span>rekaman_kebun.mp3</span><span class="track"><i></i></span><span>00:13 / 00:38</span></div>
+<img class="spec" src="spec_demo.png"><div class="cap">Spektrogram rekaman setelah preprocessing</div>
+<div class="top"><div class="r">Prediksi teratas</div><div class="n">Kacer</div><div class="l">Copsychus saularis</div><div class="pct">72%</div><div class="big"><i></i></div></div>
+<div class="row"><span class="nm">2. Kenari</span><span class="b"><i style="width:15%"></i></span><span class="v">15%</span></div>
+<div class="row"><span class="nm">3. Murai Batu</span><span class="b"><i style="width:7%"></i></span><span class="v">7%</span></div>
+<div class="meta"><div><b>38 detik</b>durasi</div><div><b>17</b>segmen 4 detik</div><div><b>Late Fusion</b>model</div><div><b>1,8 dtk</b>waktu proses</div></div>
+<div class="desc"><b>Kacer</b> (Copsychus saularis): burung pengicau berwarna hitam-putih yang umum dijumpai di pekarangan dan kebun.</div>
+<button class="btn again">Analisis rekaman lain</button>
+</main></div><div class="lbl">(b) Halaman hasil prediksi</div></div>
+</body></html>

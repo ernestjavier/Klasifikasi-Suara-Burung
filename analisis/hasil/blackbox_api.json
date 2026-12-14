@@ -1,0 +1,226 @@
+{
+  "01_kenari_uji.wav": {
+    "file": "01_kenari_uji.wav",
+    "http": 200,
+    "spektrogram": true,
+    "top3": [
+      {
+        "label": "kenari",
+        "nama_lokal": "Kenari",
+        "nama_ilmiah": "Serinus canaria",
+        "deskripsi": "Burung kecil asal Kepulauan Canary, Azores, dan Madeira yang banyak dipelihara sebagai burung kicau.",
+        "skor": 0.9149
+      },
+      {
+        "label": "kacer",
+        "nama_lokal": "Kacer",
+        "nama_ilmiah": "Copsychus saularis",
+        "deskripsi": "Burung pengicau berwarna hitam-putih yang umum dijumpai di pekarangan dan kebun.",
+        "skor": 0.0501
+      },
+      {
+        "label": "sriganti",
+        "nama_lokal": "Sriganti",
+        "nama_ilmiah": "Cinnyris jugularis",
+        "deskripsi": "Burung madu pemakan nektar; jantan berdada kuning dengan tenggorokan biru keunguan gelap.",
+        "skor": 0.0109
+      }
+    ],
+    "dikenali": true,
+    "ambang_keyakinan": 0.65,
+    "durasi_s": 60.03,
+    "jumlah_segmen": 18,
+    "model": "Hybrid KNN-XGBoost",
+    "probabilitas": {
+      "cinenen_pisang": 0.006592,
+      "hwamei": 0.003174,
+      "kacer": 0.050107,
+      "kenari": 0.914853,
+      "kepodang": 0.00167,
+      "murai_batu": 0.001447,
+      "perkutut": 0.000873,
+      "pleci": 0.007726,
+      "sriganti": 0.010873,
+      "trucukan": 0.002686
+    },
+    "waktu_proses_s": 7.65
+  },
+  "02_murai_batu_uji.mp3": {
+    "file": "02_murai_batu_uji.mp3",
+    "http": 200,
+    "spektrogram": true,
+    "top3": [
+      {
+        "label": "perkutut",
+        "nama_lokal": "Perkutut",
+        "nama_ilmiah": "Geopelia striata",
+        "deskripsi": "Merpati kecil berbulu cokelat keabu-abuan bergaris halus dengan suara anggungan yang berirama.",
+        "skor": 0.224
+      },
+      {
+        "label": "kepodang",
+        "nama_lokal": "Kepodang",
+        "nama_ilmiah": "Oriolus chinensis",
+        "deskripsi": "Burung berwarna kuning cerah dengan garis hitam yang melintasi mata hingga tengkuk.",
+        "skor": 0.2083
+      },
+      {
+        "label": "murai_batu",
+        "nama_lokal": "Murai Batu",
+        "nama_ilmiah": "Copsychus malabaricus",
+        "deskripsi": "Burung berekor panjang dengan tunggir putih dan kicauan yang merdu serta bervariasi.",
+        "skor": 0.1987
+      }
+    ],
+    "dikenali": false,
+    "ambang_keyakinan": 0.65,
+    "durasi_s": 36.78,
+    "jumlah_segmen": 8,
+    "model": "Hybrid KNN-XGBoost",
+    "probabilitas": {
+      "cinenen_pisang": 0.042545,
+      "hwamei": 0.051352,
+      "kacer": 0.152491,
+      "kenari": 0.025669,
+      "kepodang": 0.208323,
+      "murai_batu": 0.198719,
+      "perkutut": 0.22402,
+      "pleci": 0.045998,
+      "sriganti": 0.020804,
+      "trucukan": 0.030078
+    },
+    "waktu_proses_s": 4.87
+  },
+  "02_trucukan_uji.m4a": {
+    "file": "02_trucukan_uji.m4a",
+    "http": 200,
+    "spektrogram": true,
+    "top3": [
+      {
+        "label": "trucukan",
+        "nama_lokal": "Trucukan",
+        "nama_ilmiah": "Pycnonotus goiavier",
+        "deskripsi": "Burung cucak dengan bulu bagian bawah ekor berwarna kuning, umum di kebun dan permukiman.",
+        "skor": 0.5777
+      },
+      {
+        "label": "kepodang",
+        "nama_lokal": "Kepodang",
+        "nama_ilmiah": "Oriolus chinensis",
+        "deskripsi": "Burung berwarna kuning cerah dengan garis hitam yang melintasi mata hingga tengkuk.",
+        "skor": 0.1105
+      },
+      {
+        "label": "perkutut",
+        "nama_lokal": "Perkutut",
+        "nama_ilmiah": "Geopelia striata",
+        "deskripsi": "Merpati kecil berbulu cokelat keabu-abuan bergaris halus dengan suara anggungan yang berirama.",
+        "skor": 0.0982
+      }
+    ],
+    "dikenali": false,
+    "ambang_keyakinan": 0.65,
+    "durasi_s": 11.28,
+    "jumlah_segmen": 5,
+    "model": "Hybrid KNN-XGBoost",
+    "probabilitas": {
+      "cinenen_pisang": 0.003512,
+      "hwamei": 0.097543,
+      "kacer": 0.028575,
+      "kenari": 0.003692,
+      "kepodang": 0.110488,
+      "murai_batu": 0.052785,
+      "perkutut": 0.098248,
+      "pleci": 0.019285,
+      "sriganti": 0.008156,
+      "trucukan": 0.577718
+    },
+    "waktu_proses_s": 1.76
+  },
+  "03_catatan.txt": {
+    "file": "03_catatan.txt",
+    "http": 415,
+    "spektrogram": false,
+    "detail": "Format tidak didukung. Gunakan WAV, MP3, FLAC, OGG, atau M4A."
+  },
+  "03_gambar.jpg": {
+    "file": "03_gambar.jpg",
+    "http": 415,
+    "spektrogram": false,
+    "detail": "Format tidak didukung. Gunakan WAV, MP3, FLAC, OGG, atau M4A."
+  },
+  "04_lebih_20mb.wav": {
+    "file": "04_lebih_20mb.wav",
+    "http": 413,
+    "spektrogram": false,
+    "detail": "Ukuran file melebihi 20 MB."
+  },
+  "05_hening_10s.wav": {
+    "file": "05_hening_10s.wav",
+    "http": 422,
+    "spektrogram": false,
+    "detail": "Tidak ada kicauan yang terdeteksi setelah bagian hening dibuang."
+  },
+  "species": [
+    {
+      "label": "cinenen_pisang",
+      "nama_lokal": "Cinenen Pisang",
+      "nama_ilmiah": "Orthotomus sutorius",
+      "deskripsi": "Burung kecil pemakan serangga dengan ekor yang sering ditegakkan; dikenal menjahit daun untuk membuat sarang."
+    },
+    {
+      "label": "hwamei",
+      "nama_lokal": "Hwamei",
+      "nama_ilmiah": "Garrulax canorus",
+      "deskripsi": "Burung berbulu cokelat dengan garis putih di sekitar mata yang memanjang ke belakang; berasal dari Tiongkok selatan dan dikenal sebagai pengicau."
+    },
+    {
+      "label": "kacer",
+      "nama_lokal": "Kacer",
+      "nama_ilmiah": "Copsychus saularis",
+      "deskripsi": "Burung pengicau berwarna hitam-putih yang umum dijumpai di pekarangan dan kebun."
+    },
+    {
+      "label": "kenari",
+      "nama_lokal": "Kenari",
+      "nama_ilmiah": "Serinus canaria",
+      "deskripsi": "Burung kecil asal Kepulauan Canary, Azores, dan Madeira yang banyak dipelihara sebagai burung kicau."
+    },
+    {
+      "label": "kepodang",
+      "nama_lokal": "Kepodang",
+      "nama_ilmiah": "Oriolus chinensis",
+      "deskripsi": "Burung berwarna kuning cerah dengan garis hitam yang melintasi mata hingga tengkuk."
+    },
+    {
+      "label": "murai_batu",
+      "nama_lokal": "Murai Batu",
+      "nama_ilmiah": "Copsychus malabaricus",
+      "deskripsi": "Burung berekor panjang dengan tunggir putih dan kicauan yang merdu serta bervariasi."
+    },
+    {
+      "label": "perkutut",
+      "nama_lokal": "Perkutut",
+      "nama_ilmiah": "Geopelia striata",
+      "deskripsi": "Merpati kecil berbulu cokelat keabu-abuan bergaris halus dengan suara anggungan yang berirama."
+    },
+    {
+      "label": "pleci",
+      "nama_lokal": "Pleci",
+      "nama_ilmiah": "Zosterops japonicus",
+      "deskripsi": "Burung kecil berwarna hijau kekuningan dengan lingkar putih di sekitar mata."
+    },
+    {
+      "label": "sriganti",
+      "nama_lokal": "Sriganti",
+      "nama_ilmiah": "Cinnyris jugularis",
+      "deskripsi": "Burung madu pemakan nektar; jantan berdada kuning dengan tenggorokan biru keunguan gelap."
+    },
+    {
+      "label": "trucukan",
+      "nama_lokal": "Trucukan",
+      "nama_ilmiah": "Pycnonotus goiavier",
+      "deskripsi": "Burung cucak dengan bulu bagian bawah ekor berwarna kuning, umum di kebun dan permukiman."
+    }
+  ]
+}
