@@ -1,5 +1,5 @@
 {
-  "model_path": "../../model.joblib",
+  "model_path": "../../model-dama/model.joblib",
   "kode_tim": "../../KIcauv3/klasifikasi_suara_burung",
   "sample_rate": 22050,
   "panjang_segmen_s": 4.0,

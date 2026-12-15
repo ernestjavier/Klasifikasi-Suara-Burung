@@ -1,6 +1,6 @@
 # Pengenal Suara Burung (prototipe)
 
-Aplikasi web sesuai Bagian 5 laporan. Backend FastAPI memuat `model.joblib` (hybrid KNN–XGBoost) satu kali saat server mulai. Preprocessing dan ekstraksi fitur diimpor langsung dari kode training tim (`KIcauv3/klasifikasi_suara_burung/src`), sehingga fitur di aplikasi identik dengan fitur saat training.
+Aplikasi web sesuai Bagian 5 laporan. Backend FastAPI memuat `model-dama/model.joblib` (hybrid KNN–XGBoost) satu kali saat server mulai. Preprocessing dan ekstraksi fitur diimpor langsung dari kode training tim (`KIcauv3/klasifikasi_suara_burung/src`), sehingga fitur di aplikasi identik dengan fitur saat training.
 
 ## Menjalankan
 

@@ -4,8 +4,7 @@
 /*
 !/.gitignore
 !/README.md
-!/CLAUDE.md
-!/model.joblib
+!/model-dama/
 !/aplikasi/
 !/analisis/
 !/docs/

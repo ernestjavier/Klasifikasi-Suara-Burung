@@ -1,0 +1,281 @@
+seed: 42
+n_jobs: -1
+device:
+  type: cpu
+  cuda_device_id: 0
+paths:
+  raw_dir: data/raw
+  manifest: data/manifest.csv
+  split: data/split.csv
+  processed_dir: data/processed
+  features_dir: data/features
+  experiments_dir: experiments
+manifest:
+  extensions:
+  - .wav
+  - .flac
+  recording_id_regex: null
+  metadata_csv: null
+  min_recordings_per_species: 5
+split:
+  test_size: 0.2
+  group_by: recording_id
+  n_folds: 5
+  min_groups_per_species: 6
+preprocess:
+  sample_rate: 22050
+  mono: true
+  bandpass:
+    enabled: true
+    low_hz: 500
+    high_hz: 10000
+    order: 4
+    search:
+      enabled: false
+      candidates:
+      - low_hz: 300
+        high_hz: 8000
+      - low_hz: 500
+        high_hz: 10000
+      - low_hz: 1000
+        high_hz: 10000
+      - null
+      eval_model: xgboost
+      metric: macro_f1
+      level: segment
+      tolerance: 0.005
+  noise_reduction:
+    enabled: true
+    stationary: true
+    prop_decrease: 0.8
+  silence_removal:
+    enabled: true
+    top_db: 30
+  segment:
+    length_s: 4.0
+    overlap: 0.5
+    min_energy_ratio: 0.1
+    min_last_ratio: 0.5
+  normalize:
+    enabled: true
+    method: peak
+    target_rms: 0.1
+augmentation:
+  enabled: true
+  copies_per_segment: 2
+  methods:
+    gaussian_noise:
+      enabled: true
+      p: 0.5
+      snr_db:
+      - 10
+      - 30
+    background_noise:
+      enabled: false
+      p: 0.5
+      snr_db:
+      - 5
+      - 20
+      noise_dir: data/noise
+    time_shift:
+      enabled: true
+      p: 0.5
+      max_shift_s: 0.5
+    pitch_shift:
+      enabled: true
+      p: 0.3
+      semitones:
+      - -1.0
+      - 1.0
+    time_stretch:
+      enabled: true
+      p: 0.3
+      rate:
+      - 0.9
+      - 1.1
+    gain:
+      enabled: true
+      p: 0.5
+      db:
+      - -6
+      - 6
+    random_bandpass:
+      enabled: false
+      p: 0.3
+      low_hz:
+      - 200
+      - 1000
+      high_hz:
+      - 6000
+      - 10000
+    reverb:
+      enabled: false
+      p: 0.3
+      rt60_s:
+      - 0.1
+      - 0.6
+      wet:
+      - 0.2
+      - 0.5
+    time_masking:
+      enabled: false
+      p: 0.3
+      n_masks: 1
+      max_mask_s: 0.3
+    freq_masking:
+      enabled: false
+      p: 0.3
+      center_hz:
+      - 500
+      - 9000
+      width_hz:
+      - 100
+      - 800
+features:
+  stft:
+    n_fft: 2048
+    hop_length: 512
+  aggregation:
+  - mean
+  - std
+  - min
+  - max
+  - skew
+  - kurtosis
+  mfcc:
+    enabled: true
+    n_mfcc: 20
+    n_mels: 64
+    delta: true
+    delta2: true
+  spectral:
+    enabled: true
+    centroid: true
+    bandwidth: true
+    rolloff: true
+    contrast: true
+    flatness: true
+  temporal:
+    enabled: true
+    zcr: true
+    rms: true
+  chroma:
+    enabled: false
+  mel_stats:
+    enabled: false
+    n_mels: 32
+model:
+  mode: hybrid
+  scaler: standard
+  pca:
+    enabled: false
+    n_components: 0.95
+  knn:
+    k: 18
+    metric: manhattan
+    weights: distance
+  xgboost:
+    n_estimators: 500
+    learning_rate: 0.053716649386843146
+    max_depth: 4
+    subsample: 0.5188537557715989
+    colsample_bytree: 0.9470827933745667
+    min_child_weight: 1
+    early_stopping_rounds: 30
+    class_weight: balanced
+  hybrid:
+    knn_features:
+      class_proba: true
+      neighbor_dist_nearest: true
+      neighbor_dist_mean: true
+      neighbor_dist_per_class: false
+train:
+  cv: true
+  variant: null
+  use_tuned_params: true
+tuning:
+  enabled: true
+  n_trials: 40
+  metric: macro_f1
+  level: segment
+  space:
+    knn:
+      model.knn.k:
+        type: int
+        low: 1
+        high: 25
+      model.knn.metric:
+        type: categorical
+        choices:
+        - euclidean
+        - manhattan
+        - cosine
+      model.knn.weights:
+        type: categorical
+        choices:
+        - uniform
+        - distance
+    xgboost:
+      model.xgboost.max_depth:
+        type: int
+        low: 3
+        high: 10
+      model.xgboost.learning_rate:
+        type: float
+        low: 0.01
+        high: 0.3
+        log: true
+      model.xgboost.subsample:
+        type: float
+        low: 0.5
+        high: 1.0
+      model.xgboost.colsample_bytree:
+        type: float
+        low: 0.3
+        high: 1.0
+      model.xgboost.min_child_weight:
+        type: int
+        low: 1
+        high: 10
+ablation:
+  enabled: true
+  level: segment
+  metric: macro_f1
+  tolerance_std: 1.0
+  variants:
+  - name: knn
+    mode: knn
+  - name: xgboost
+    mode: xgboost
+  - name: hybrid1_proba
+    mode: hybrid
+    final_candidate: true
+    overrides:
+      model.hybrid.knn_features:
+        class_proba: true
+        neighbor_dist_nearest: false
+        neighbor_dist_mean: false
+        neighbor_dist_per_class: false
+  - name: hybrid2_proba_dist
+    mode: hybrid
+    final_candidate: true
+    overrides:
+      model.hybrid.knn_features:
+        class_proba: true
+        neighbor_dist_nearest: true
+        neighbor_dist_mean: true
+        neighbor_dist_per_class: false
+  - name: hybrid3_proba_dist_perclass
+    mode: hybrid
+    final_candidate: true
+    overrides:
+      model.hybrid.knn_features:
+        class_proba: true
+        neighbor_dist_nearest: true
+        neighbor_dist_mean: true
+        neighbor_dist_per_class: true
+evaluation:
+  topk:
+  - 3
+  - 5
+  recording_aggregation: mean_proba

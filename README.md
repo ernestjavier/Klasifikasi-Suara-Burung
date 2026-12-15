@@ -5,7 +5,7 @@ Proyek PBL Machine Learning, S1 Informatika semester 5, Kelompok Bening.
 | Folder / file | Isi |
 |---|---|
 | `aplikasi/` | Aplikasi web (FastAPI + HTML/JS). Lihat `aplikasi/README.md`. |
-| `model.joblib` | Model hybrid KNN–XGBoost yang dipakai aplikasi (≈50 MB). |
+| `model-dama/` | Model hybrid KNN–XGBoost yang dipakai aplikasi (`model.joblib`, ≈50 MB, dilatih di CPU) beserta metrik dan confusion matrix run `2026-12-14_224222_hybrid_default`. |
 | `KIcauv3/klasifikasi_suara_burung/` | Pipeline training tim (`run_pipeline.py`, `src/`, `config/`). Aplikasi mengimpor `src/` dari sini. |
 | `KIcauv3/01_download_data.py` | Skrip unduh dataset dari GBIF. |
 | `analisis/` | Skrip evaluasi, EDA, uji aplikasi (`01`–`12`) dan ringkasan hasilnya di `analisis/hasil/`. |
@@ -25,7 +25,7 @@ pip install -r aplikasi\requirements.txt
 
 ## Menjalankan aplikasi
 
-Dari folder repo (yang berisi `model.joblib`):
+Dari folder repo (yang berisi `model-dama/`):
 
 ```powershell
 python -m uvicorn backend.main:app --app-dir aplikasi --port 8000

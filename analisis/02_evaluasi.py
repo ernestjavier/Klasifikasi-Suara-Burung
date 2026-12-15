@@ -61,7 +61,7 @@ def plot_cm(cm, labels, title, path):
 
 
 def main():
-    b = joblib.load(ROOT / "model.joblib")
+    b = joblib.load(ROOT / "model-dama" / "model.joblib")
     model, classes = b["model"], list(b["classes"])
     try:
         model.xgb_.model_.set_params(device="cpu")

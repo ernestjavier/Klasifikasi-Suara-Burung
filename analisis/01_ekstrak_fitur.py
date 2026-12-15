@@ -38,7 +38,7 @@ def proses(row: dict, pre: dict, bp: dict, fcfg: dict):
 
 
 def main():
-    bundle = joblib.load(ROOT / "model.joblib")
+    bundle = joblib.load(ROOT / "model-dama" / "model.joblib")
     cfg = bundle["config"]
     split = pd.read_csv(TEAM / "data" / "split.csv")
     rows = split.to_dict("records")

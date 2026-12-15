@@ -1,0 +1,128 @@
+{
+  "mode": "hybrid",
+  "variant": "default",
+  "seed": 42,
+  "fit_seconds": 157.2,
+  "n_train_segments": 10551,
+  "n_aug_segments": 21102,
+  "classes": [
+    "cinenen_pisang",
+    "hwamei",
+    "kacer",
+    "kenari",
+    "kepodang",
+    "murai_batu",
+    "perkutut",
+    "pleci",
+    "sriganti",
+    "trucukan"
+  ],
+  "cv": {
+    "scores": [
+      0.6245975927682583,
+      0.6375849666652934,
+      0.5894643651077927,
+      0.6488300287567037,
+      0.6532824269524997
+    ],
+    "mean": 0.6307518760501095,
+    "std": 0.022907074100062,
+    "best_iterations": [
+      407,
+      366,
+      234,
+      480,
+      241
+    ],
+    "n_estimators_final": 366,
+    "fold_metrics": [
+      {
+        "n": 1674,
+        "accuracy": 0.6344086021505376,
+        "balanced_accuracy": 0.6285565330464309,
+        "macro_f1": 0.6245975927682583,
+        "weighted_f1": 0.6324211555660747,
+        "macro_precision": 0.6268971631697611,
+        "weighted_precision": 0.6369455071783604,
+        "macro_recall": 0.6285565330464309,
+        "weighted_recall": 0.6344086021505376,
+        "roc_auc_macro": 0.926265373686252,
+        "roc_auc_micro": 0.9286887198516888,
+        "log_loss": 1.1181191350806534
+      },
+      {
+        "n": 2214,
+        "accuracy": 0.6467931345980127,
+        "balanced_accuracy": 0.6442765920630847,
+        "macro_f1": 0.6375849666652934,
+        "weighted_f1": 0.6468302317201536,
+        "macro_precision": 0.6435968229678741,
+        "weighted_precision": 0.6589562957267551,
+        "macro_recall": 0.6442765920630847,
+        "weighted_recall": 0.6467931345980127,
+        "roc_auc_macro": 0.9310631645720591,
+        "roc_auc_micro": 0.9323195348534837,
+        "log_loss": 1.0669415659352968
+      },
+      {
+        "n": 2151,
+        "accuracy": 0.597396559739656,
+        "balanced_accuracy": 0.5927146030749765,
+        "macro_f1": 0.5894643651077927,
+        "weighted_f1": 0.5979455338449663,
+        "macro_precision": 0.5920222539129038,
+        "weighted_precision": 0.6041960166164273,
+        "macro_recall": 0.5927146030749765,
+        "weighted_recall": 0.597396559739656,
+        "roc_auc_macro": 0.9000710290161814,
+        "roc_auc_micro": 0.8987905466433503,
+        "log_loss": 1.3085111516654808
+      },
+      {
+        "n": 2121,
+        "accuracy": 0.6595945308816596,
+        "balanced_accuracy": 0.6542766168897126,
+        "macro_f1": 0.6488300287567037,
+        "weighted_f1": 0.65993738342622,
+        "macro_precision": 0.6543211396886625,
+        "weighted_precision": 0.6705708210307597,
+        "macro_recall": 0.6542766168897126,
+        "weighted_recall": 0.6595945308816596,
+        "roc_auc_macro": 0.9345860981561243,
+        "roc_auc_micro": 0.9375084855873387,
+        "log_loss": 1.0458858437613956
+      },
+      {
+        "n": 2391,
+        "accuracy": 0.685487243831033,
+        "balanced_accuracy": 0.6636263449997928,
+        "macro_f1": 0.6532824269524997,
+        "weighted_f1": 0.6897163314175818,
+        "macro_precision": 0.6556177213828427,
+        "weighted_precision": 0.703872779376112,
+        "macro_recall": 0.6636263449997928,
+        "weighted_recall": 0.685487243831033,
+        "roc_auc_macro": 0.9403938336552414,
+        "roc_auc_micro": 0.9449258938377219,
+        "log_loss": 0.9653863146038564
+      }
+    ],
+    "seconds": 742.3
+  },
+  "knn_oof_acc": 0.5016586105582409,
+  "device": "cpu",
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "librosa": "1.0.1",
+    "soundfile": "0.14.0",
+    "noisereduce": "3.0.3",
+    "optuna": "5.1.0",
+    "joblib": "1.6.0",
+    "pyarrow": "26.0.1"
+  }
+}

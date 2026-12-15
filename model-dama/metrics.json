@@ -1,0 +1,148 @@
+{
+  "run": "2026-12-14_224222_hybrid_default",
+  "mode": "hybrid",
+  "variant": "default",
+  "predict_seconds_per_1000_segments": 1.197,
+  "segment": {
+    "n": 2354,
+    "accuracy": 0.6898895497026338,
+    "balanced_accuracy": 0.6703707794943193,
+    "macro_f1": 0.669939978712728,
+    "weighted_f1": 0.6892174823151523,
+    "macro_precision": 0.6727634251813096,
+    "weighted_precision": 0.691874158796497,
+    "macro_recall": 0.6703707794943193,
+    "weighted_recall": 0.6898895497026338,
+    "roc_auc_macro": 0.9447451372909486,
+    "roc_auc_micro": 0.9474384384102581,
+    "top3_accuracy": 0.8776550552251486,
+    "top5_accuracy": 0.9384027187765506,
+    "log_loss": 0.9463984162262244,
+    "top_confusions": [
+      [
+        "pleci",
+        "sriganti",
+        35
+      ],
+      [
+        "kacer",
+        "kenari",
+        28
+      ],
+      [
+        "murai_batu",
+        "trucukan",
+        28
+      ],
+      [
+        "kepodang",
+        "murai_batu",
+        26
+      ],
+      [
+        "sriganti",
+        "kenari",
+        24
+      ],
+      [
+        "hwamei",
+        "kacer",
+        19
+      ],
+      [
+        "perkutut",
+        "pleci",
+        19
+      ],
+      [
+        "perkutut",
+        "kepodang",
+        18
+      ],
+      [
+        "kepodang",
+        "hwamei",
+        17
+      ],
+      [
+        "kenari",
+        "kacer",
+        16
+      ]
+    ]
+  },
+  "recording": {
+    "n": 379,
+    "accuracy": 0.762532981530343,
+    "balanced_accuracy": 0.7611009332061963,
+    "macro_f1": 0.7619404848633893,
+    "weighted_f1": 0.7628721313664386,
+    "macro_precision": 0.7655346709089681,
+    "weighted_precision": 0.7659822048067775,
+    "macro_recall": 0.7611009332061963,
+    "weighted_recall": 0.762532981530343,
+    "roc_auc_macro": 0.9632796638761153,
+    "roc_auc_micro": 0.9623498088212202,
+    "top3_accuracy": 0.9287598944591029,
+    "top5_accuracy": 0.9630606860158312,
+    "log_loss": 0.8166531098305173,
+    "top_confusions": [
+      [
+        "kepodang",
+        "murai_batu",
+        5
+      ],
+      [
+        "pleci",
+        "sriganti",
+        4
+      ],
+      [
+        "trucukan",
+        "kepodang",
+        4
+      ],
+      [
+        "trucukan",
+        "murai_batu",
+        4
+      ],
+      [
+        "kacer",
+        "hwamei",
+        3
+      ],
+      [
+        "kacer",
+        "kepodang",
+        3
+      ],
+      [
+        "kepodang",
+        "hwamei",
+        3
+      ],
+      [
+        "murai_batu",
+        "trucukan",
+        3
+      ],
+      [
+        "pleci",
+        "kepodang",
+        3
+      ],
+      [
+        "cinenen_pisang",
+        "kacer",
+        2
+      ]
+    ]
+  },
+  "recording_aggregation": "mean_proba",
+  "sanity_knn": {
+    "oof_train_acc": 0.5016586105582409,
+    "test_acc": 0.6023789294817332,
+    "gap": -0.10072031892349231
+  }
+}
